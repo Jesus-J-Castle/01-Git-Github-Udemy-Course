@@ -1,0 +1,12 @@
+{
+    "name": "Proyecto Chanchito",
+    "version": "1.0.0",
+    "main": "index.js",
+    "author": "Chanchito Feliz JJ",
+    "realAuthor": "Jose De Jesus",
+
+    "gato": {
+        "nombre": "Pelusa",
+        "color": "Blanco"
+    }
+}
